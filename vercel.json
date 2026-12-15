@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Quadrant_CEO_Portfolio.html" }
+  ]
+}
